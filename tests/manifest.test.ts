@@ -2,10 +2,10 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 import test from 'node:test';
-import { pathToFileURL } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const MANIFEST_PATH = 'com.johan-kuijt.moneybird-timer.sdPlugin/manifest.json';
-const SDK_DIST = 'node_modules/@elgato/streamdeck/dist/plugin';
+const SDK_DIST = path.dirname(fileURLToPath(import.meta.resolve('@elgato/streamdeck')));
 
 /** Matches `requiresVersion(7.1, connection.version, "feature")` in the SDK's build. */
 const REQUIRES_VERSION =
