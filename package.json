@@ -35,7 +35,7 @@
     "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
-    "@elgato/streamdeck": "^3.0.6",
+    "@elgato/streamdeck": "^3.0.8",
     "axios": "1.22.0",
     "date-fns": "^4.4.0"
   },
