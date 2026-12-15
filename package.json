@@ -16,7 +16,7 @@
   },
   "type": "module",
   "devDependencies": {
-    "@elgato/cli": "^1.10.5",
+    "@elgato/cli": "^1.10.7",
     "@eslint/js": "^9.39.5",
     "@rollup/plugin-commonjs": "^29.1.0",
     "@rollup/plugin-json": "^6.1.0",
